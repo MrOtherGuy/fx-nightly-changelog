@@ -1,0 +1,712 @@
+{
+ "date": "2026-12-23",
+ "buildid": "20261223093633",
+ "cset": "96971c3abeecb3ffc906a53c0e180e360e0590c2",
+ "bugs": [
+  {
+   "bugid": 2102868,
+   "status": "RESOLVED",
+   "component": "Core:Audio/Video",
+   "summary": "MSE eviction removes data just appended before the playback position while keeping distant buffered ranges, stalling YouTube audio after backward seeks"
+  },
+  {
+   "bugid": 2106797,
+   "status": "RESOLVED",
+   "component": "Core:Audio/Video",
+   "summary": "Null-deref crash in [@ mozilla::dom::MediaKeySession::MediaKeySession] when MediaKeys.createSession() is called after the window is destroyed"
+  },
+  {
+   "bugid": 2108845,
+   "status": "RESOLVED",
+   "component": "Core:Audio/Video: Playback",
+   "summary": "Perma /encrypted-media/drm-keystatuses-multiple-sessions.https.html | single tracking bug"
+  },
+  {
+   "bugid": 2102647,
+   "status": "RESOLVED",
+   "component": "Core:CSS Parsing and Computation",
+   "summary": "Deep-cloning a CssRule shallow-copies the NestedDeclarations declaration block, so the cloned rule shares the original's block and lock instead of getting an independent copy."
+  },
+  {
+   "bugid": 1597059,
+   "status": "RESOLVED",
+   "component": "Core:DOM: Core & HTML",
+   "summary": "wowhead.com leaks ad iframes"
+  },
+  {
+   "bugid": 2071709,
+   "status": "RESOLVED",
+   "component": "Core:DOM: Core & HTML",
+   "summary": "The command attribute from Invoker Command API works wrongly on dialog tags in Firefox when the browser is in full screen"
+  },
+  {
+   "bugid": 2107421,
+   "status": "RESOLVED",
+   "component": "Core:DOM: Core & HTML",
+   "summary": "change moveBefore-into-disconnecting-subtree-iframe.html to be .tentative"
+  },
+  {
+   "bugid": 2108582,
+   "status": "RESOLVED",
+   "component": "Core:DOM: Core & HTML",
+   "summary": "Intermittent TEST-UNEXPECTED-PASS | /html/semantics/forms/the-select-element/customizable-select/select-picker-icon-content-none.html"
+  },
+  {
+   "bugid": 2108701,
+   "status": "RESOLVED",
+   "component": "Core:DOM: Core & HTML",
+   "summary": "Crash in [@ mozilla::dom::EventSourceImpl::AssertIsOnTargetThread] at content process shutdown when the EventSource channel cannot be created"
+  },
+  {
+   "bugid": 2108399,
+   "status": "RESOLVED",
+   "component": "Core:DOM: Editor",
+   "summary": "GTK IME tests shouldn't look at environment variables"
+  },
+  {
+   "bugid": 2108269,
+   "status": "RESOLVED",
+   "component": "Core:DOM: Security",
+   "summary": "Add a crashtest for bug 2049409"
+  },
+  {
+   "bugid": 2108274,
+   "status": "RESOLVED",
+   "component": "Core:DOM: Security",
+   "summary": "Add test for Bug 1966927"
+  },
+  {
+   "bugid": 2100831,
+   "status": "RESOLVED",
+   "component": "Core:DOM: UI Events & Focus Handling",
+   "summary": "Add automtated test for bug 1176959"
+  },
+  {
+   "bugid": 2100846,
+   "status": "RESOLVED",
+   "component": "Core:DOM: UI Events & Focus Handling",
+   "summary": "Add automated test for bug 2051354"
+  },
+  {
+   "bugid": 2100848,
+   "status": "RESOLVED",
+   "component": "Core:DOM: UI Events & Focus Handling",
+   "summary": "Add automtated test for bug 2061489"
+  },
+  {
+   "bugid": 2108442,
+   "status": "RESOLVED",
+   "component": "Core:DOM: UI Events & Focus Handling",
+   "summary": "[GTK] Composition event batching doesn't work in key snooping mode"
+  },
+  {
+   "bugid": 2107119,
+   "status": "RESOLVED",
+   "component": "Core:Gecko Profiler",
+   "summary": "Profiling blacks out Google Sheets"
+  },
+  {
+   "bugid": 2105048,
+   "status": "RESOLVED",
+   "component": "Core:Graphics",
+   "summary": "qcms Rust gtest input generator overwrites its red and green sweeps"
+  },
+  {
+   "bugid": 2097543,
+   "status": "RESOLVED",
+   "component": "Core:Graphics: Canvas2D",
+   "summary": "Crash in [@ mozilla::gfx::CanvasManagerParent::Init]"
+  },
+  {
+   "bugid": 2108724,
+   "status": "RESOLVED",
+   "component": "Core:Graphics: Canvas2D",
+   "summary": "Re-enable dom/canvas/test/test_imagebitmap_on_worker.html"
+  },
+  {
+   "bugid": 2104637,
+   "status": "RESOLVED",
+   "component": "Core:Graphics: CanvasWebGL",
+   "summary": "Reading the placeholder canvas of a WebGL OffscreenCanvas that lives on a worker can return the image upside down"
+  },
+  {
+   "bugid": 1784425,
+   "status": "RESOLVED",
+   "component": "Core:Internationalization",
+   "summary": "The code comments in Localization.webidl are out of date"
+  },
+  {
+   "bugid": 2108142,
+   "status": "RESOLVED",
+   "component": "Core:JavaScript Engine: JIT",
+   "summary": "Avoid reading `fflags` when checking exact floating-point to integer conversions on riscv64"
+  },
+  {
+   "bugid": 2099877,
+   "status": "RESOLVED",
+   "component": "Core:JavaScript: GC",
+   "summary": "Concurrent string atomization exposes capacity as a GC base pointer"
+  },
+  {
+   "bugid": 2106352,
+   "status": "RESOLVED",
+   "component": "Core:JavaScript: GC",
+   "summary": "Intermittent Assertion failure: !(*refp).toGCThing()->isMarkedBlack(), at checkouts/gecko/js/src/jit/VMFunctions.cpp:X"
+  },
+  {
+   "bugid": 2108529,
+   "status": "RESOLVED",
+   "component": "Core:JavaScript: Standard Library",
+   "summary": "Correct the bug number in the comment on the URI Encode functions"
+  },
+  {
+   "bugid": 2108809,
+   "status": "RESOLVED",
+   "component": "Core:Layout",
+   "summary": "restore nsDisplayListBuilderMode::FrameVisibility"
+  },
+  {
+   "bugid": 1913247,
+   "status": "RESOLVED",
+   "component": "Core:Layout: Columns",
+   "summary": "layout/generic/crashtests/1816574.html has assertions when running layout/generic/crashtests standalone"
+  },
+  {
+   "bugid": 2108877,
+   "status": "RESOLVED",
+   "component": "Core:Layout: Generated Content, Lists, and Counters",
+   "summary": "Perma TEST-UNEXPECTED-FAIL | /html/semantics/forms/the-select-element/customizable-select/select-picker-icon-content-image.html | Testing http://web-platform.test:8000/html/semantics/ - when Gecko 164 merges to Beta on 2027-01-07"
+  },
+  {
+   "bugid": 2108084,
+   "status": "RESOLVED",
+   "component": "Core:Layout: Scrolling and Overflow",
+   "summary": "Frequent full display list builds while overlay scrollbars fade on pages with a hidden scrollbar"
+  },
+  {
+   "bugid": 2108774,
+   "status": "RESOLVED",
+   "component": "Core:Layout: Tables",
+   "summary": "min-width: fit-content() on table cells is treated as min-content when max-width is an intrinsic keyword"
+  },
+  {
+   "bugid": 2106775,
+   "status": "RESOLVED",
+   "component": "Core:MFBT",
+   "summary": "Keep large mozilla::Vector buffers a little under whole MiB sizes"
+  },
+  {
+   "bugid": 2108386,
+   "status": "RESOLVED",
+   "component": "Core:Machine Learning: General",
+   "summary": "Retest and tune relevant memories semantic similarity threshold based on recommendation"
+  },
+  {
+   "bugid": 2108923,
+   "status": "RESOLVED",
+   "component": "Core:Machine Learning: General",
+   "summary": "Add model endpoint information to Memories and Journeys Glean telemetry"
+  },
+  {
+   "bugid": 2101164,
+   "status": "RESOLVED",
+   "component": "Core:Machine Learning: On Device",
+   "summary": "PageExtractor has additional latency when reading background tabs"
+  },
+  {
+   "bugid": 2108513,
+   "status": "RESOLVED",
+   "component": "Core:Networking",
+   "summary": "Remove unused LoadInfo::ReleaseMembers declaration"
+  },
+  {
+   "bugid": 2108038,
+   "status": "RESOLVED",
+   "component": "Core:Networking: HTTP",
+   "summary": "WebSocket upgrade hangs in CONNECTING forever when a late HTTPS RR re-dispatches it onnto a coalesced HTTP/2 connection"
+  },
+  {
+   "bugid": 2101765,
+   "status": "RESOLVED",
+   "component": "Core:Panning and Zooming",
+   "summary": "Intermittent gfx/layers/apz/test/mochitest/test_group_bug1534549.html | single tracking bug"
+  },
+  {
+   "bugid": 2089158,
+   "status": "RESOLVED",
+   "component": "Core:Privacy: Anti-Tracking",
+   "summary": "Remove Legacy Telemetry instrumentation from Core :: Privacy: Anti-Tracking"
+  },
+  {
+   "bugid": 2100542,
+   "status": "RESOLVED",
+   "component": "Core:Privacy: Anti-Tracking",
+   "summary": "Optionally record and query the domains of blocked trackers in the tracking database"
+  },
+  {
+   "bugid": 2106589,
+   "status": "RESOLVED",
+   "component": "Core:Security: Process Sandboxing",
+   "summary": "Shader recompilation on every startup with Intel GPUs when Firefox is started from a directory the GPU process cannot query"
+  },
+  {
+   "bugid": 2108862,
+   "status": "RESOLVED",
+   "component": "Core:Storage: Bucket File System",
+   "summary": "Perma [tier 2] /file-system-access/showPicker-cross-origin.https.window.html | single tracking bug"
+  },
+  {
+   "bugid": 1870900,
+   "status": "RESOLVED",
+   "component": "Core:Widget: Gtk",
+   "summary": "Firefox on SteamDeck won't resize menus when using touch like it does on Win 11"
+  },
+  {
+   "bugid": 2106627,
+   "status": "RESOLVED",
+   "component": "Core:mozglue",
+   "summary": "TSan deadlocks in a SIGPROF handler when FutexSyscall reports a futex wait that the syscall() interposer also reports"
+  },
+  {
+   "bugid": 2106630,
+   "status": "RESOLVED",
+   "component": "Core:mozglue",
+   "summary": "TSan CHECK failure (thr->slot) or hang when SIGPROF interrupts the syscall() interposer's futex wait"
+  },
+  {
+   "bugid": 2094532,
+   "status": "RESOLVED",
+   "component": "Developer Infrastructure:AI for Development",
+   "summary": "Tell agents in the desktop-theme skills when to run ./mach lint"
+  },
+  {
+   "bugid": 2102485,
+   "status": "RESOLVED",
+   "component": "Developer Infrastructure:Linting and Formatting: JavaScript",
+   "summary": "add an ESLint rule that warns about test-only hooks in production code"
+  },
+  {
+   "bugid": 2105084,
+   "status": "RESOLVED",
+   "component": "Developer Infrastructure:Source Documentation",
+   "summary": "Build the docs with Python 3.13 and update Sphinx to 9.2.0"
+  },
+  {
+   "bugid": 2108306,
+   "status": "RESOLVED",
+   "component": "Enterprise Products:Firefox",
+   "summary": "Perma browser/components/enterprisepolicies/tests/xpcshell/test_policies_schema.js | single tracking bug"
+  },
+  {
+   "bugid": 2108341,
+   "status": "RESOLVED",
+   "component": "Enterprise Products:Firefox",
+   "summary": "Enforce x-restart-required: true for policies without explicit live support"
+  },
+  {
+   "bugid": 2078409,
+   "status": "RESOLVED",
+   "component": "Firefox:Address Bar",
+   "summary": "Let UrlbarInputBase subclasses add a location to engagement telemetry"
+  },
+  {
+   "bugid": 2084637,
+   "status": "RESOLVED",
+   "component": "Firefox:Address Bar",
+   "summary": "Animate address bar dropdown with motion design tokens"
+  },
+  {
+   "bugid": 2105407,
+   "status": "VERIFIED",
+   "component": "Firefox:Address Bar",
+   "summary": "Enable about:privatebrowsing searchbar in nightly"
+  },
+  {
+   "bugid": 2108345,
+   "status": "RESOLVED",
+   "component": "Firefox:Address Bar",
+   "summary": "Suggestion title has become shortened by blank area after \"Switch to tab\" button making tabs harder to identify"
+  },
+  {
+   "bugid": 2103419,
+   "status": "RESOLVED",
+   "component": "Firefox:Bookmarks & History",
+   "summary": "Bookmarks toolbar panels need animation"
+  },
+  {
+   "bugid": 2106673,
+   "status": "RESOLVED",
+   "component": "Firefox:Downloads Panel",
+   "summary": "Migrate DTE Download from Content Context Menu test"
+  },
+  {
+   "bugid": 2102324,
+   "status": "NEW",
+   "component": "Firefox:IP Protection",
+   "summary": "Add rule applied confirmation hint for browser startup rule"
+  },
+  {
+   "bugid": 2107514,
+   "status": "RESOLVED",
+   "component": "Firefox:New Tab Page",
+   "summary": "Enable type checking for newtab/content-src with exception for failing files"
+  },
+  {
+   "bugid": 2107543,
+   "status": "RESOLVED",
+   "component": "Firefox:New Tab Page",
+   "summary": "Remove the classic widgets row and sidebar layout from New Tab"
+  },
+  {
+   "bugid": 2108514,
+   "status": "RESOLVED",
+   "component": "Firefox:PDF Viewer",
+   "summary": "Update PDF.js to new version fee7cd0a70f98f3b3daed070ea6a3e16596b842d from 2026-12-21 18:33:41 UTC"
+  },
+  {
+   "bugid": 2105849,
+   "status": "RESOLVED",
+   "component": "Firefox:Private Browsing",
+   "summary": "Remove Nova conditions from the private browsing indicator"
+  },
+  {
+   "bugid": 2105850,
+   "status": "RESOLVED",
+   "component": "Firefox:Private Browsing",
+   "summary": "Stop setting `browser.nova.enabled` in the private window theme test"
+  },
+  {
+   "bugid": 2105851,
+   "status": "RESOLVED",
+   "component": "Firefox:Private Browsing",
+   "summary": "Remove the Nova pref check from the app menu update banner"
+  },
+  {
+   "bugid": 1896910,
+   "status": "RESOLVED",
+   "component": "Firefox:Remote Settings Client",
+   "summary": "Add Remote Settings API sphinx-js autoclass to docs"
+  },
+  {
+   "bugid": 1586813,
+   "status": "RESOLVED",
+   "component": "Firefox:Search",
+   "summary": "Support for separate default private search engines in relation to Permanent Private Browsing Mode"
+  },
+  {
+   "bugid": 2108297,
+   "status": "RESOLVED",
+   "component": "Firefox:Search",
+   "summary": "Update search configuration v3 schema with the new 'automotive' device type"
+  },
+  {
+   "bugid": 2108334,
+   "status": "RESOLVED",
+   "component": "Firefox:Search",
+   "summary": "Fix the device type passed to the Rust search engine selector for the V3 environment"
+  },
+  {
+   "bugid": 2106351,
+   "status": "RESOLVED",
+   "component": "Firefox:Sidebar",
+   "summary": "Expand on hover shrinks the content area by 2 pixels"
+  },
+  {
+   "bugid": 2096824,
+   "status": "RESOLVED",
+   "component": "Firefox Build System:General",
+   "summary": "Disable -Wuse-after-free for tests that intentionally use freed memory with GCC"
+  },
+  {
+   "bugid": 2108470,
+   "status": "RESOLVED",
+   "component": "Firefox Build System:General",
+   "summary": "Use moz-src for toolkit/components/processsingleton"
+  },
+  {
+   "bugid": 2108499,
+   "status": "RESOLVED",
+   "component": "Firefox Build System:General",
+   "summary": "Use moz-src for toolkit/components/search"
+  },
+  {
+   "bugid": 2108581,
+   "status": "RESOLVED",
+   "component": "Firefox Build System:General",
+   "summary": "Bustage on Windows: generated_message_util.h(205,3): error: could use a defaulted version"
+  },
+  {
+   "bugid": 2101551,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Accounts and Sync",
+   "summary": "Crash in [@ java.lang.IllegalStateException: at org.mozilla.fenix.components.AccountAbnormalities.onReady(AccountAbnormalities.kt:103)]"
+  },
+  {
+   "bugid": 2108081,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Accounts and Sync",
+   "summary": "Memory leak: CloseLastSyncedTabObserver retains ExternalAppBrowserActivity if it finishes before its view is attached"
+  },
+  {
+   "bugid": 2081679,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Bookmarks",
+   "summary": "[takeout-bookmarks] Add a feature module and a playground app"
+  },
+  {
+   "bugid": 2108957,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Bookmarks",
+   "summary": "Stop relying on an unsound smart cast in PlacesBookmarksStorageTest"
+  },
+  {
+   "bugid": 2109092,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Crash Reporting",
+   "summary": "Update Sentry to version 8.69.1"
+  },
+  {
+   "bugid": 2095176,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Experimentation and Telemetry",
+   "summary": "Messaging System does not reflect experiment changes applied while Fenix is running"
+  },
+  {
+   "bugid": 2102514,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Experimentation and Telemetry",
+   "summary": "Add Search Widget targeting and new Messaging Action to show Add Widget to Homescreen system prompt"
+  },
+  {
+   "bugid": 2103147,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Experimentation and Telemetry",
+   "summary": "Add an `enabled:` flag to `MessageData` to make it easy to toggle messages on and off"
+  },
+  {
+   "bugid": 2103431,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Experimentation and Telemetry",
+   "summary": "Add a \"reset messaging state\" adb-only Intent receiver"
+  },
+  {
+   "bugid": 2108388,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Experimentation and Telemetry",
+   "summary": "[VPN] Record Nimbus targeting events for the VPN onboarding sheet and VPN use"
+  },
+  {
+   "bugid": 2109087,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Experimentation and Telemetry",
+   "summary": "Update Adjust SDK to version 5.9.0"
+  },
+  {
+   "bugid": 2107998,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:General",
+   "summary": "Remove unused support-ktx extensions"
+  },
+  {
+   "bugid": 2108619,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:General",
+   "summary": "Update android nightly application-services version bump to new version adaa20c7c1af91a030a8847f08dde9c98398256f from 2026-12-22 05:03:36 UTC"
+  },
+  {
+   "bugid": 2108805,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:General",
+   "summary": "Avoid mocking callbacks in DefaultDeleteBrowsingDataControllerTest"
+  },
+  {
+   "bugid": 2033968,
+   "status": "ASSIGNED",
+   "component": "Firefox for Android:Onboarding",
+   "summary": "Firefox should not prompt to be set as default if another channel of Firefox is already default browser"
+  },
+  {
+   "bugid": 2101060,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Onboarding",
+   "summary": "Clarify naming and readability in onboarding sync card auto-advance"
+  },
+  {
+   "bugid": 2100543,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Privacy",
+   "summary": "Show zero states in the trackers blocked pill and the protections dashboard"
+  },
+  {
+   "bugid": 2100544,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Privacy",
+   "summary": "Show the blocked domains when tapping a protections dashboard category"
+  },
+  {
+   "bugid": 2100545,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Privacy",
+   "summary": "Remove the bar visualization from the protections dashboard and sort its categories"
+  },
+  {
+   "bugid": 2100546,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Privacy",
+   "summary": "Update the protections dashboard header to show the 30-day and total counts"
+  },
+  {
+   "bugid": 2100547,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Privacy",
+   "summary": "Count blocked trackers over the last 30 days"
+  },
+  {
+   "bugid": 2100548,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Privacy",
+   "summary": "Allow removing the trackers blocked pill from the homepage and tabs tray with a long press"
+  },
+  {
+   "bugid": 2105963,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Privacy",
+   "summary": "Show a \"Clear cookies and site data\" button in the tracking protections dashboard"
+  },
+  {
+   "bugid": 2108344,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Privacy",
+   "summary": "Add a cryptominers category to the tracking protections dashboard"
+  },
+  {
+   "bugid": 2079958,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Search",
+   "summary": "Update Search widget previews to reflect the build channel logo"
+  },
+  {
+   "bugid": 2103228,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Tooling",
+   "summary": "Add a mobile/android/.editorconfig that sets 4-space indentation for Android XML files"
+  },
+  {
+   "bugid": 2108006,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Tooling",
+   "summary": "Declare support-ktx dependencies the way the Dependency Analysis Gradle Plugin recommends"
+  },
+  {
+   "bugid": 2108174,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Tooling",
+   "summary": "Replace support-ktx's findViewInHierarchy and toHexString with their androidx and stdlib equivalents"
+  },
+  {
+   "bugid": 2108991,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Tooling",
+   "summary": "Update ZXing to version 3.6.0"
+  },
+  {
+   "bugid": 2108349,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:UI Tests",
+   "summary": "Create new verifyTheSetAsDefaultBrowserSystemDialogTest regression UI test for the efficiency framework"
+  },
+  {
+   "bugid": 2106799,
+   "status": "RESOLVED",
+   "component": "Focus:General",
+   "summary": "When selecting \"Tap to open the tab that's using your camera\" notification opens the app where you left off"
+  },
+  {
+   "bugid": 2108352,
+   "status": "RESOLVED",
+   "component": "Focus:General",
+   "summary": "Migrate ETP exceptions list in settings to compose."
+  },
+  {
+   "bugid": 2103349,
+   "status": "RESOLVED",
+   "component": "Mozilla QA:STArFox",
+   "summary": "Migrate the form_autofill tests to dte-ui-test"
+  },
+  {
+   "bugid": 2060206,
+   "status": "RESOLVED",
+   "component": "Remote Protocol:WebDriver BiDi",
+   "summary": "network.getData should send response body as binary if it contains invalid UTF-8"
+  },
+  {
+   "bugid": 2107767,
+   "status": "ASSIGNED",
+   "component": "Taskcluster:General",
+   "summary": "Intermittent macOS dte-ui [taskcluster:error] <nil>"
+  },
+  {
+   "bugid": 2106425,
+   "status": "ASSIGNED",
+   "component": "Toolkit:Crash Reporting",
+   "summary": "Android isolated content process crashes take a very long time before the crash page is displayed"
+  },
+  {
+   "bugid": 1621678,
+   "status": "RESOLVED",
+   "component": "Toolkit:Downloads API",
+   "summary": "Warning pop-up is not displayed while trying to close Firefox during an ongoing download process if the browser console is open"
+  },
+  {
+   "bugid": 2106664,
+   "status": "RESOLVED",
+   "component": "Toolkit:Error Pages",
+   "summary": "Add aboutNetError_domainCorrection test"
+  },
+  {
+   "bugid": 2108235,
+   "status": "RESOLVED",
+   "component": "Toolkit:Places",
+   "summary": "Migrate places.properties to Fluent"
+  },
+  {
+   "bugid": 1930862,
+   "status": "NEW",
+   "component": "Web Compatibility:Site Reports",
+   "summary": "www.canva.com - The video is not displayed"
+  },
+  {
+   "bugid": 1954694,
+   "status": "ASSIGNED",
+   "component": "Web Compatibility:Site Reports",
+   "summary": "www.downtomeet.com - The page is blank"
+  },
+  {
+   "bugid": 2054315,
+   "status": "REOPENED",
+   "component": "Web Compatibility:Site Reports",
+   "summary": "youtube vertical video full screen doesn't display correctly"
+  },
+  {
+   "bugid": 2056486,
+   "status": "ASSIGNED",
+   "component": "Web Compatibility:Site Reports",
+   "summary": "parrotessentials.co.uk - Header navigation drop-down menus missing, preventing access to subcategories"
+  },
+  {
+   "bugid": 2093106,
+   "status": "ASSIGNED",
+   "component": "Web Compatibility:Site Reports",
+   "summary": "Creating passkeys on Instagram fails during prompt for WhatsApp 2FA code (Firefox 162 and Nightly 162, macOS 27)"
+  },
+  {
+   "bugid": 2108350,
+   "status": "RESOLVED",
+   "component": "Web Compatibility:Site Reports",
+   "summary": "www.instagram.com - Instagram/Facebook login hangs in Firefox due to blocked Passkey iframe"
+  }
+ ],
+ "fixed": 107,
+ "total": 117,
+ "restricted": 17
+}
