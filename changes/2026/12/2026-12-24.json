@@ -1,0 +1,448 @@
+{
+ "date": "2026-12-24",
+ "buildid": "20261224093746",
+ "cset": "0bedf0d8e4ea20e7e5c5e948c9464eba573bda63",
+ "bugs": [
+  {
+   "bugid": 2107931,
+   "status": "RESOLVED",
+   "component": "Core:Audio/Video: Web Codecs",
+   "summary": "WebCodecs decoder reset() followed by configure() with the same config recreates the platform decoder"
+  },
+  {
+   "bugid": 2108905,
+   "status": "RESOLVED",
+   "component": "Core:CSS Parsing and Computation",
+   "summary": "11% perf_reftest_singletons regression on 17 December 2026"
+  },
+  {
+   "bugid": 2109406,
+   "status": "RESOLVED",
+   "component": "Core:CSS Parsing and Computation",
+   "summary": "Defer the line-clamp root lookup until clamping is needed"
+  },
+  {
+   "bugid": 2109478,
+   "status": "RESOLVED",
+   "component": "Core:CSS Parsing and Computation",
+   "summary": ":scope:has() inside @scope does not update when a matching child is inserted"
+  },
+  {
+   "bugid": 1610528,
+   "status": "RESOLVED",
+   "component": "Core:DOM: Core & HTML",
+   "summary": "Kill `about:logo`"
+  },
+  {
+   "bugid": 2105686,
+   "status": "RESOLVED",
+   "component": "Core:DOM: Core & HTML",
+   "summary": "showModal() opens a dialog after beforetoggle removes its containing iframe"
+  },
+  {
+   "bugid": 1952676,
+   "status": "RESOLVED",
+   "component": "Core:DOM: Navigation",
+   "summary": "nsSHistory.cpp: inaccurate \"browser.navigation.requireUserInteraction is still disabled everywhere.\""
+  },
+  {
+   "bugid": 2106507,
+   "status": "RESOLVED",
+   "component": "Core:DOM: Navigation",
+   "summary": "Have nsSHistory.cpp NotifyListeners warn and remove leaked listeners"
+  },
+  {
+   "bugid": 2109415,
+   "status": "RESOLVED",
+   "component": "Core:DOM: Security",
+   "summary": "Always exempt resource: and chrome: images, styles and DTDs from CSP"
+  },
+  {
+   "bugid": 2091910,
+   "status": "RESOLVED",
+   "component": "Core:Graphics",
+   "summary": "Fix D3D11 state preservation during video shader blits"
+  },
+  {
+   "bugid": 2096173,
+   "status": "RESOLVED",
+   "component": "Core:Graphics",
+   "summary": "Crash in [@ mozilla::layers::CompositorBridgeParent::RecvAdoptChild]"
+  },
+  {
+   "bugid": 2108658,
+   "status": "RESOLVED",
+   "component": "Core:JavaScript Engine",
+   "summary": "Write structured clone arrays in bulk when no byte swap is needed"
+  },
+  {
+   "bugid": 2108429,
+   "status": "RESOLVED",
+   "component": "Core:JavaScript Engine: JIT",
+   "summary": "Shorten the 64-bit constant load in the riscv64 byteSwap without Zbb"
+  },
+  {
+   "bugid": 2090292,
+   "status": "RESOLVED",
+   "component": "Core:JavaScript: WebAssembly",
+   "summary": "Improve calls to not-yet-Ion-compiled Wasm code"
+  },
+  {
+   "bugid": 2109125,
+   "status": "RESOLVED",
+   "component": "Core:Layout",
+   "summary": "`UniqueOrNonOwningPtr` leaks the object it owns when another pointer is moved into it"
+  },
+  {
+   "bugid": 2093225,
+   "status": "RESOLVED",
+   "component": "Core:Layout: Form Controls",
+   "summary": "Untrusted empty-touches TouchEvent on <input type=range> crashes the content process (nsTArray out-of-bounds attempted read in nsRangeFrame::GetValueAtEventPoint)"
+  },
+  {
+   "bugid": 2108389,
+   "status": "ASSIGNED",
+   "component": "Core:Layout: Scrolling and Overflow",
+   "summary": "Software keyboard covers the bottom of a position:fixed bar after focusing a textarea in it"
+  },
+  {
+   "bugid": 2104563,
+   "status": "RESOLVED",
+   "component": "Core:Machine Learning: Frontend",
+   "summary": "[Research][FE] Update research reports on the Smart Window Tasks page while it is open"
+  },
+  {
+   "bugid": 2106652,
+   "status": "RESOLVED",
+   "component": "Core:Machine Learning: Frontend",
+   "summary": "AITab image bugs"
+  },
+  {
+   "bugid": 2106665,
+   "status": "RESOLVED",
+   "component": "Core:Machine Learning: Frontend",
+   "summary": "Add a header to the Highlight to Search three-dot menu"
+  },
+  {
+   "bugid": 2108526,
+   "status": "RESOLVED",
+   "component": "Core:Memory Allocator",
+   "summary": "arena_stats_t fields are accessed across threads with no protection"
+  },
+  {
+   "bugid": 1993595,
+   "status": "RESOLVED",
+   "component": "Core:Networking",
+   "summary": "Fenix applink speculative connection can be closed by network:link-status-changed event and network_http_move_to_pending_list_after_network_change"
+  },
+  {
+   "bugid": 2103278,
+   "status": "RESOLVED",
+   "component": "Core:Networking",
+   "summary": "dcz responses with a zstd window above 8 MB fail to decode, although RFC 9842 requires clients to accept windows up to 1.25 × the dictionary size"
+  },
+  {
+   "bugid": 2109186,
+   "status": "RESOLVED",
+   "component": "Core:Networking: HTTP",
+   "summary": "Concurrent HTTP/2 uploads fail with NS_ERROR_UNEXPECTED since bug 2105062"
+  },
+  {
+   "bugid": 2089481,
+   "status": "RESOLVED",
+   "component": "Core:Security: Process Sandboxing",
+   "summary": "GMP sandbox stat() trap leaks a file descriptor per call"
+  },
+  {
+   "bugid": 2089701,
+   "status": "RESOLVED",
+   "component": "Core:Widget: Gtk",
+   "summary": "[Linux] `popuphiding`/`popuphidden` are not fired for an open XUL popup when its chrome window is closed"
+  },
+  {
+   "bugid": 2109450,
+   "status": "RESOLVED",
+   "component": "Core:Widget: Gtk",
+   "summary": "[Wayland] Window stays black after the GPU process crashes and restarts"
+  },
+  {
+   "bugid": 2080890,
+   "status": "RESOLVED",
+   "component": "Core:XML",
+   "summary": "Crash in [@ nsExpatDriver::ParseChunk::<T>::operator()]"
+  },
+  {
+   "bugid": 2109353,
+   "status": "RESOLVED",
+   "component": "Core:XUL",
+   "summary": "Remove broadcaster / broadcasterset."
+  },
+  {
+   "bugid": 2109354,
+   "status": "RESOLVED",
+   "component": "Core:XUL",
+   "summary": "Remove XULElement.observes"
+  },
+  {
+   "bugid": 2109476,
+   "status": "RESOLVED",
+   "component": "Core:XUL",
+   "summary": "Use hasAttribute(\"disabled\") in gestureSupport.js"
+  },
+  {
+   "bugid": 2109481,
+   "status": "RESOLVED",
+   "component": "Core:XUL",
+   "summary": "Stop using observes in report-broken-site panels."
+  },
+  {
+   "bugid": 2108406,
+   "status": "RESOLVED",
+   "component": "Data Platform and Tools:Glean: SDK",
+   "summary": "Report number of pending pings deleted per doctype"
+  },
+  {
+   "bugid": 2036402,
+   "status": "NEW",
+   "component": "Developer Infrastructure:Lint and Formatting",
+   "summary": "coverity: Apply std::move where values can be moved instead of copied"
+  },
+  {
+   "bugid": 2000986,
+   "status": "RESOLVED",
+   "component": "Developer Infrastructure:Source Code Analysis",
+   "summary": "nsGridContainerFrame.cpp: baselineTrack is unused"
+  },
+  {
+   "bugid": 2096754,
+   "status": "RESOLVED",
+   "component": "Firefox:Address Bar",
+   "summary": "Desktop should include appropriate Merino search params for geo expansion"
+  },
+  {
+   "bugid": 2105838,
+   "status": "RESOLVED",
+   "component": "Firefox:General",
+   "summary": "Update CSPs that rely on local resources being exempted"
+  },
+  {
+   "bugid": 2106668,
+   "status": "RESOLVED",
+   "component": "Firefox:Menus",
+   "summary": "Add contextmenu_paste_image tests"
+  },
+  {
+   "bugid": 2108481,
+   "status": "RESOLVED",
+   "component": "Firefox:New Tab Page",
+   "summary": "Remove classic New Tab layout code from Highlights (recent activity) + interest picker"
+  },
+  {
+   "bugid": 2108482,
+   "status": "RESOLVED",
+   "component": "Firefox:New Tab Page",
+   "summary": "Remove classic New Tab layout code from Ad Banner components"
+  },
+  {
+   "bugid": 2105847,
+   "status": "RESOLVED",
+   "component": "Firefox:Private Browsing",
+   "summary": "Remove the `browser.nova.enabled` checks from about:privatebrowsing"
+  },
+  {
+   "bugid": 2098670,
+   "status": "RESOLVED",
+   "component": "Firefox:Protections UI",
+   "summary": "Intermittent browser/base/content/test/browser-trustPanel/browser_trust_panel_icon.js | single tracking bug"
+  },
+  {
+   "bugid": 2106634,
+   "status": "RESOLVED",
+   "component": "Firefox:Protections UI",
+   "summary": "Split `browser_trust_panel_icon.js`, which exceeds its timeout on slow builds"
+  },
+  {
+   "bugid": 2073604,
+   "status": "RESOLVED",
+   "component": "Firefox:Settings UI",
+   "summary": "Allow blocking new notification requests from the Notifications page, and disable controls locked by policy"
+  },
+  {
+   "bugid": 2109355,
+   "status": "ASSIGNED",
+   "component": "Firefox:Sidebar",
+   "summary": "remove dead <observes> usage in sidebar."
+  },
+  {
+   "bugid": 2106943,
+   "status": "ASSIGNED",
+   "component": "Firefox:Tabbed Browser",
+   "summary": "Remove the early return for an empty URL or `where` from URILoadingHelper.openLinkIn"
+  },
+  {
+   "bugid": 2108503,
+   "status": "RESOLVED",
+   "component": "Firefox Build System:General",
+   "summary": "Use moz-src for toolkit/components/taskscheduler/"
+  },
+  {
+   "bugid": 2103638,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Contextual AI",
+   "summary": "[L2P refactor] Implement TtsVoiceProvider and TtsEngine"
+  },
+  {
+   "bugid": 1915670,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Design System and Theming",
+   "summary": "[Adaptive Tier 2] [Keyboard navigation] The focus state jumps to the light theme option when selecting a theme"
+  },
+  {
+   "bugid": 2095724,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Experimentation and Telemetry",
+   "summary": "Evolve Messaging System data types toward an \"envelope/content\" scheme"
+  },
+  {
+   "bugid": 2103147,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Experimentation and Telemetry",
+   "summary": "Add an `enabled:` flag to `MessageData` to make it easy to toggle messages on and off"
+  },
+  {
+   "bugid": 2095870,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:General",
+   "summary": "Remove unused navigation actions from Fenix nav_graph.xml"
+  },
+  {
+   "bugid": 2109224,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:General",
+   "summary": "Update android nightly application-services version bump to new version fbad622c7f4cc2769d43c117c1cd7cc71c068683 from 2026-12-23 05:03:57 UTC"
+  },
+  {
+   "bugid": 2109298,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Homepage",
+   "summary": "[a11y] When increasing the font size of the device, the score is not centered"
+  },
+  {
+   "bugid": 2087170,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Onboarding",
+   "summary": "Simplify how onboarding page callbacks are passed to OnboardingContent"
+  },
+  {
+   "bugid": 2086539,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:Tooling",
+   "summary": "Let AcornPaddingRule allow 0.dp inside conditional padding expressions"
+  },
+  {
+   "bugid": 2108349,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:UI Tests",
+   "summary": "Create new verifyTheSetAsDefaultBrowserSystemDialogTest regression UI test for the efficiency framework"
+  },
+  {
+   "bugid": 2108824,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:UI Tests",
+   "summary": "Fully automate verifyTheSetAsDefaultBrowserOnboardingCardTest efficiency UI test"
+  },
+  {
+   "bugid": 2108879,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:UI Tests",
+   "summary": "Create new deleteSitePermissionsDataTest regression UI test for the efficiency framework"
+  },
+  {
+   "bugid": 2109332,
+   "status": "RESOLVED",
+   "component": "Firefox for Android:UI Tests",
+   "summary": "Create two new S2S related efficiency regression UI tests"
+  },
+  {
+   "bugid": 2108890,
+   "status": "RESOLVED",
+   "component": "Focus:General",
+   "summary": "Migrate custom domain list and adding new domains to compose."
+  },
+  {
+   "bugid": 2109057,
+   "status": "RESOLVED",
+   "component": "Focus:General",
+   "summary": "Migrate Add to home screen dialog to compose."
+  },
+  {
+   "bugid": 2109443,
+   "status": "RESOLVED",
+   "component": "GeckoView:General",
+   "summary": "Update SnakeYAML to version 2.7"
+  },
+  {
+   "bugid": 2108100,
+   "status": "RESOLVED",
+   "component": "Thunderbird:Mail Window Front End",
+   "summary": "Windows: The color swatch of the spaces toolbar is behind the customize popup"
+  },
+  {
+   "bugid": 2106425,
+   "status": "RESOLVED",
+   "component": "Toolkit:Crash Reporting",
+   "summary": "Android isolated content process crashes take a very long time before the crash page is displayed"
+  },
+  {
+   "bugid": 2103971,
+   "status": "RESOLVED",
+   "component": "Toolkit:Password Manager",
+   "summary": "Replace `@type {object}` with a specific type for `_rsClient` in `LoginRecipes`"
+  },
+  {
+   "bugid": 2108842,
+   "status": "RESOLVED",
+   "component": "Toolkit:Places",
+   "summary": "Expiring old favicon relations reads all the relations since the SQLite 3.55.0 upgrade"
+  },
+  {
+   "bugid": 1900983,
+   "status": "RESOLVED",
+   "component": "Toolkit:Startup and Profile System",
+   "summary": "URL/file argument ignored when passing --allow-downgrade and the command line is remoted to an existing instance"
+  },
+  {
+   "bugid": 2005950,
+   "status": "RESOLVED",
+   "component": "Toolkit:Startup and Profile System",
+   "summary": "Intermittent browser/components/profiles/tests/browser/browser_preferences.js | single tracking bug"
+  },
+  {
+   "bugid": 2105302,
+   "status": "RESOLVED",
+   "component": "Toolkit:Startup and Profile System",
+   "summary": "SelectableProfileService's macOS dock icon redraw timer outlives uninit and makes updateProfile reject on a null #currentProfile"
+  },
+  {
+   "bugid": 2109422,
+   "status": "RESOLVED",
+   "component": "Toolkit:UniFFI Bindings",
+   "summary": "`./mach uniffi generate` fails on beta and release checkouts"
+  },
+  {
+   "bugid": 1930133,
+   "status": "ASSIGNED",
+   "component": "Web Compatibility:Site Reports",
+   "summary": "google.co.uk - \"Add photos\" button is not functional"
+  },
+  {
+   "bugid": 2090027,
+   "status": "RESOLVED",
+   "component": "Web Compatibility:Site Reports",
+   "summary": "sportschau.de - Videos do not play and show a playback error"
+  }
+ ],
+ "fixed": 68,
+ "total": 73,
+ "restricted": 25
+}
